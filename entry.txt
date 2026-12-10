@@ -1,0 +1,1 @@
+Shipped: migrated 8,000 rows, lost none, found 12 duplicates named Dave. Doing: deduping Dave. Blocked: Dave keeps signing up with new emails to feel seen.
